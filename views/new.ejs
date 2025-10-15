@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Blog - Blog App</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<%- include('header') %>
+
+
+    <main>
+        <section class="form-section">
+            <div class="container">
+                <div class="form-container">
+                    <div class="form-header">
+                        <h2 class="form-title">Create New Blog Post</h2>
+                        <p class="form-subtitle"></p>
+                    </div>
+
+                    <form method="POST" action="/blogs" class="blog-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="title" class="form-label">Blog Title</label>
+                                <input type="text" id="title" name="title" class="form-input" placeholder="Enter your blog title" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="author" class="form-label">Author Name</label>
+                                <input type="text" id="author" name="author" class="form-input" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="category" class="form-label">Category</label>
+                                <select id="category" name="category" class="form-select" required>
+                                    <option value="">Select a category</option>
+                                    <% categories.forEach(cat => { %>
+                                        <option value="<%= cat %>"><%= cat %></option>
+                                    <% }) %>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="content" class="form-label">Blog Content</label>
+                            <textarea id="content" name="content" class="form-textarea" rows="12" placeholder="Write your blog content here..." required></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large">Publish Blog</button>
+                            <a href="/" class="btn btn-secondary btn-large">Cancel</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>

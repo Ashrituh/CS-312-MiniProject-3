@@ -1,0 +1,22 @@
+<header class="header" style="background: #1e293b; border-bottom: 1px solid #334155;">
+  <div class="container" style="display: flex; justify-content: space-between; align-items: center; padding: 15px 0;">
+    <a href="/" class="logo" style="color: #60a5fa; font-size: 22px; font-weight: bold; text-decoration: none;">
+      My Blog
+    </a>
+    
+    <nav class="nav-links" style="display: flex; align-items: center; gap: 18px;">
+      <% if (user) { %>
+        <span style="color: #e2e8f0; font-weight: 500;">Hi, <%= user.name %></span>
+        <a href="/account" style="color: #60a5fa; text-decoration: none; font-weight: 500;">Account</a>
+        <a href="/logout" style="background: #dc2626; color: #fff; padding: 6px 14px; border-radius: 5px; text-decoration: none; font-weight: 500;">
+          Logout
+        </a>
+      <% } else { %>
+        <a href="/login" style="color: #60a5fa; text-decoration: none; font-weight: 500;">Login</a>
+        <a href="/signup" style="background: #3b82f6; color: #fff; padding: 6px 14px; border-radius: 5px; text-decoration: none; font-weight: 500;">
+          Sign Up
+        </a>
+      <% } %>
+    </nav>
+  </div>
+</header>

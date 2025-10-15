@@ -1,0 +1,30 @@
+{
+  "name": "blog-web-app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A blog web application using Node.js, Express.js, and EJS",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "connect-flash": "^0.1.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "express-session": "^1.18.2",
+    "md5": "^2.3.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "blog",
+    "nodejs",
+    "express",
+    "ejs"
+  ],
+  "license": "MIT"
+}
